@@ -326,8 +326,8 @@ $('rewrite-epub').addEventListener('click', () => {
   setTimeout(() => URL.revokeObjectURL(url), 10000);
 });
 
-// The rewrite as a new chapter of a book in Fukurou Library, named after the video.
-const library = FukurouLibrary.panel($('library'), {
+// The rewrite as a new chapter of a book in Xiaoma Library, named after the video.
+const library = XiaomaLibrary.panel($('library'), {
   title: () => {
     const doc = docFor('rewrite');
     return doc?.meta?.title || state?.title || '';

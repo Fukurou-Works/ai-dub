@@ -283,7 +283,7 @@ body.side [hidden] {
   font-style: italic;
 }
 
-/* Adding the text to a book in Fukurou Library (library.js). */
+/* Adding the text to a book in Xiaoma Library (library.js). */
 .library {
   margin: 10px 14px 0;
   font-family: system-ui, sans-serif;
