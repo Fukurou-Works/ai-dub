@@ -4,7 +4,7 @@ A Chrome extension that dubs YouTube videos. It reads the video's captions, tran
 
 ## What you need
 
-- An AI API key: Anthropic (default model `claude-sonnet-5-5`), or any OpenAI-compatible service.
+- An AI API key: Anthropic (default model `claude-sonnet-5-6`), or any OpenAI-compatible service.
 - An Azure Speech resource: its key and region, from the resource's "Keys and Endpoint" page in the Azure portal.
 
 ## Install
@@ -83,7 +83,7 @@ For both:
 
 | Setting | Default | Notes |
 |---|---|---|
-| AI service, base URL, key, model | Anthropic, `claude-sonnet-5-5` | Same options as the AI Context Translate extension |
+| AI service, base URL, key, model | Anthropic, `claude-sonnet-5-6` | Same options as the AI Context Translate extension |
 | Dub into | Simplified Chinese | 17 languages, each with a default Azure voice |
 | Video notes | on | One extra AI request per video |
 | Azure region / key | `eastus` / empty | Leave "Custom endpoint" empty. If the portal's `https://<region>.api.cognitive.microsoft.com/` endpoint is pasted, it is converted to the speech host automatically. Only Azure China or a private speech host needs a value |
